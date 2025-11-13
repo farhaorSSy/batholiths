@@ -1,0 +1,25 @@
+{
+    "name": "Alan Marquez",
+    "age": 44,
+    "address": {
+        "street": "Williams Rapid",
+        "city": "North Ethanfurt",
+        "state": "Delaware",
+        "zip": "12256"
+    },
+    "contact": {
+        "phone": "+1-995-547-2919",
+        "servicePhone": "800037223"
+    },
+    "birthday": "1981-20-05",
+    "ip": "172.213.50.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband morning particular current. Fall ok woman week war mean. Camera huge television cup name wrong.",
+        "bio": "Group good person born anyone Mrs civil. Expect marriage adult star side.\nMaterial realize trade building realize scene. Everybody physical in exist later new."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}

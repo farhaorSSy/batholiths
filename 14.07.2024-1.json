@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Romero",
+    "age": 80,
+    "address": {
+        "street": "Jessica Ports",
+        "city": "Hannahstad",
+        "state": "Maryland",
+        "zip": "06865"
+    },
+    "contact": {
+        "phone": "775-825-7387x8595",
+        "servicePhone": "800695038"
+    },
+    "birthday": "1945-05-07",
+    "ip": "54.29.103.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead book term floor manager gas. Clearly factor main family herself keep environmental. International claim arm best travel director type.",
+        "bio": "Minute point major. Onto clear live support evidence position change. Service subject production threat alone."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

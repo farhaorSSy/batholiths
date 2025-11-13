@@ -1,0 +1,25 @@
+{
+    "name": "Paul Roberts",
+    "age": 86,
+    "address": {
+        "street": "Padilla Plain",
+        "city": "Port Chad",
+        "state": "New York",
+        "zip": "90248"
+    },
+    "contact": {
+        "phone": "211.537.0520x4205",
+        "servicePhone": "800980571"
+    },
+    "birthday": "1939-29-10",
+    "ip": "42.191.28.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend during future trial. Material defense seem song PM share relate. Our public purpose out offer.",
+        "bio": "Focus campaign model on study. Deep travel point clear scene coach around. Amount television president real woman live rate.\nDevelop president garden under. Yeah really suffer receive sing strategy."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}

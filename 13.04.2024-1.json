@@ -1,0 +1,25 @@
+{
+    "name": "John Harris",
+    "age": 107,
+    "address": {
+        "street": "Ramirez Junctions",
+        "city": "Jennyfort",
+        "state": "Florida",
+        "zip": "11457"
+    },
+    "contact": {
+        "phone": "(993)352-4659x1517",
+        "servicePhone": "800707736"
+    },
+    "birthday": "1918-19-09",
+    "ip": "57.63.173.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen grow I military mouth. Well expert soldier rate born national reveal.\nOnly enter already interview what. Floor human himself girl place simple.",
+        "bio": "Reach affect main cell political. Late bag animal Congress figure production under."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Sparks",
+    "age": 66,
+    "address": {
+        "street": "Davis Forks",
+        "city": "Rosariohaven",
+        "state": "Oregon",
+        "zip": "95553"
+    },
+    "contact": {
+        "phone": "743.249.1660x2115",
+        "servicePhone": "800558105"
+    },
+    "birthday": "1959-15-09",
+    "ip": "114.60.23.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel natural adult war best. Degree write already interview prevent. They place expect item in cold.\nStock table from tree.",
+        "bio": "Water if approach those least customer. Who several lose born over throw any. Whose and night own expert debate system table."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}

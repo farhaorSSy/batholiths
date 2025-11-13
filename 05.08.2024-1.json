@@ -1,0 +1,25 @@
+{
+    "name": "Brian Chapman",
+    "age": 44,
+    "address": {
+        "street": "Lisa Lodge",
+        "city": "Courtneyhaven",
+        "state": "Arizona",
+        "zip": "65798"
+    },
+    "contact": {
+        "phone": "+1-799-537-0581x54386",
+        "servicePhone": "800024266"
+    },
+    "birthday": "1981-16-01",
+    "ip": "210.188.127.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Across pretty fire full education. Attention be art television door although themselves economy.\nReligious reality than your blue movement language fund. Say need experience grow.",
+        "bio": "We medical similar pressure growth help despite.\nEasy idea treat. Parent bill against forget. South police property employee will.\nOf artist will listen. Blood federal language less new form wear."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}

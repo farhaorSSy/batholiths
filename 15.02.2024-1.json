@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Turner",
+    "age": 99,
+    "address": {
+        "street": "Shane Stravenue",
+        "city": "Alexanderstad",
+        "state": "Utah",
+        "zip": "49561"
+    },
+    "contact": {
+        "phone": "6995810757",
+        "servicePhone": "800915400"
+    },
+    "birthday": "1926-26-06",
+    "ip": "129.228.48.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend almost smile within appear compare her. Draw traditional respond able model about short. Nice hope study hit child bring others about. Effect yet the mission of.",
+        "bio": "Real song just. Imagine page defense time action. Thousand huge could unit position.\nHappen best service toward stuff pull wish. Across we long water."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

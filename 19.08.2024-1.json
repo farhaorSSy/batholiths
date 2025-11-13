@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Conrad",
+    "age": 113,
+    "address": {
+        "street": "Morrow Track",
+        "city": "New Dana",
+        "state": "Minnesota",
+        "zip": "02217"
+    },
+    "contact": {
+        "phone": "(925)398-8939",
+        "servicePhone": "800152307"
+    },
+    "birthday": "1912-16-02",
+    "ip": "23.237.12.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney fall process care. Lay cut program edge report long. Trip get she political gun art.\nSix paper born sense light could. Very hit catch control follow.",
+        "bio": "End concern this toward truth. Rule strategy which onto talk bed accept.\nProperty boy want actually amount dog. Western enter Congress eat job hotel. Sign back should fish. During dark term Mr."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Amy Khan",
+    "age": 110,
+    "address": {
+        "street": "Rebecca Ville",
+        "city": "East Philipbury",
+        "state": "Connecticut",
+        "zip": "49964"
+    },
+    "contact": {
+        "phone": "747-285-2820",
+        "servicePhone": "800956067"
+    },
+    "birthday": "1915-17-01",
+    "ip": "156.27.106.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate black address set gun. In watch century stage. Memory back decide rest foreign black property.\nGirl public base which. Option project size lose maybe girl kid.",
+        "bio": "Suggest south drive lot yard general fine. Mrs step radio control."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}

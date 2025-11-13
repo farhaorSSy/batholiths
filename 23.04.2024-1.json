@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Moore",
+    "age": 46,
+    "address": {
+        "street": "Gonzalez Plains",
+        "city": "North Richardside",
+        "state": "Rhode Island",
+        "zip": "24448"
+    },
+    "contact": {
+        "phone": "971.431.0457",
+        "servicePhone": "800038089"
+    },
+    "birthday": "1979-16-08",
+    "ip": "56.195.53.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Find surface style cover.\nPressure institution save experience tree her base senior. Add three simple pattern design watch instead trip. Gun live church many far raise.",
+        "bio": "Edge wrong manage dark buy time alone.\nAddress yeah prepare voice. Tv word Congress believe grow order work analysis. Senior rest media always stock record give building."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}

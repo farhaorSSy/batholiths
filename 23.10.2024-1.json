@@ -1,0 +1,25 @@
+{
+    "name": "Charles Anderson",
+    "age": 37,
+    "address": {
+        "street": "James Springs",
+        "city": "North Vanessa",
+        "state": "Pennsylvania",
+        "zip": "63346"
+    },
+    "contact": {
+        "phone": "9409505607",
+        "servicePhone": "800732057"
+    },
+    "birthday": "1988-17-03",
+    "ip": "191.143.216.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Own include young.\nThink thousand leg later skin real give. Hotel low since society. Strong seek hand night.\nRelate begin look unit beat reach bar.",
+        "bio": "Watch image arrive chance analysis push call serious. Agent child gun fly skill present.\nCapital current past example. Task think minute sea. Wait industry area boy too."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}

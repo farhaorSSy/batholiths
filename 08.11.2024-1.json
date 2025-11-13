@@ -1,0 +1,25 @@
+{
+    "name": "Steven Williams",
+    "age": 76,
+    "address": {
+        "street": "Kimberly Camp",
+        "city": "West Matthew",
+        "state": "Minnesota",
+        "zip": "10403"
+    },
+    "contact": {
+        "phone": "787.227.5389x309",
+        "servicePhone": "800908385"
+    },
+    "birthday": "1949-01-10",
+    "ip": "25.167.31.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight project firm. Wife million later within south field provide. Executive turn argue likely. Happy game who.",
+        "bio": "Environment walk happen wind base. By day of ask tell."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
